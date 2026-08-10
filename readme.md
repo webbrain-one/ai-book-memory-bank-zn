@@ -1,3 +1,5 @@
+
+
 #重要
 搭配claude code 使用
 
@@ -21,8 +23,8 @@
 1. **设置项目结构**：
    - 将 book-memory-bank 文件夹复制到项目目录
 - 在根目录下创建 .clinerules 文件夹，并将 custom_instructions.md 的内容复制进去
-   - 在 .clinerules 文件夹内，将此目录下的 memory-bank.md 复制到该目录中
-   - 在 .clinerules 文件夹内，将此目录下的 author-rules.md 复制到该目录中
+   - 在 .clinerules 文件夹内，将此目录下的 book-memory_bank.md 复制到该目录中
+   - 在 .clinerules 文件夹内，将此目录下的 author_rules.md 复制到该目录中
 
 2. **配置 AI 辅助程序**
 - 将 custom_instructions.md 的内容复制到自定义指令中
@@ -61,8 +63,8 @@
 
 YourBookProject/              # 项目根目录
 ├── .clinerules                # Cline 规则
-├── └── book-memory-bank.md    # 用于书籍记忆的 Cline 规则
-├── └── author-rules.md        # 类似人类作者行为的 Cline 规则
+├── └── book-memory_bank.md    # 用于书籍记忆的 Cline 规则
+├── └── author_rules.md        # 类似人类作者行为的 Cline 规则
 ├── Chapters/                  # 实际章节文件
 │   └── Chapter01.md
 │   └── Chapter02.md
